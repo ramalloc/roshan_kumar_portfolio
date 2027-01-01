@@ -1,9 +1,12 @@
-# Build and Deploy an Amazing 3D Developer Portfolio in React with Three.js
+# Roshan Kumar · Orbital portfolio
 
-![3D Website](https://i.ibb.co/ryytGVx/Screenshot-2023-11-25-at-11-28-11-AM.png)
+Extract into a fresh directory. Use Node 22.12+ or 24 and run `npm ci` followed by `npm run dev`. Open http://localhost:3000. The App Router lives in the root app folder. Keep old src/pages and pages folders out of this project.
 
-### [🌟 Become a top 1% Next.js 14 developer in only one course](https://jsmastery.pro/next14)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
-### [📙 Free Three.js Cheatsheet](https://resource.jsmastery.pro/threejs-cheatsheet)
-### [🌐 Best Hosting for Your Websites](https://hostinger.com/javascript10)
+Run `npm run typecheck`, `npm run build`, then `npm run preview`. The static export is in out/. Deploy this folder to static hosting or import the project into Vercel with the included Next.js config. No environment variables are required.
 
+Edit profile details and case studies in lib/portfolio.ts. Chapter introductions are in components/journey.tsx. Keep the six planets and projects in the same order. Replace public/Roshan_Kumar_Resume.pdf when updating the résumé.
+
+The interactive examples use fictional data in local React state. No transaction, filing or external API runs. Drag horizontally, click a planet, or use the keyboard-accessible chapter links. Pause stops ambient animation. System reduced motion disables autoplay and smooth scrolling.
+
+The renderer uses Three.js camera projection and geometric satellite parts on a Canvas 2D surface. Planet lighting is precomputed. Run `node scripts/materials.cjs` from the root to regenerate the included textures. Fonts, images and the résumé are served locally.
+The OZii example stores only the order of its three fictional tasks in local storage. Reset clears that entry.
